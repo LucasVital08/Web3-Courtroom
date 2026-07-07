@@ -1,0 +1,22 @@
+{
+  "name": "@web3-courtroom/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Solidity smart contracts for Web3 Courtroom — on-chain dispute registry",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:localhost": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "export-abi": "hardhat run scripts/export-abi.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.26.0",
+    "solc": "0.8.24",
+    "ts-node": "10.9.2",
+    "typescript": "5.6.3"
+  }
+}
